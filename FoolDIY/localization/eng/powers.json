@@ -1,0 +1,22 @@
+{
+
+  "FOOLDIY-RIVER_OF_SORROW_POWER.title": "River of Sorrow",
+  "FOOLDIY-RIVER_OF_SORROW_POWER.description": "At the start of your turn, gain Energy if you have more Sadness in hand than at the start of last turn.",
+  "FOOLDIY-RIVER_OF_SORROW_POWER.smartDescription": "At the start of your turn, gain Energy if you have more Sadness in hand than at the start of last turn.",
+
+  "FOOLDIY-SORROW_TO_JOY_POWER.title": "Bittersweet",
+  "FOOLDIY-SORROW_TO_JOY_POWER.description": "Until end of turn, Sadness entering your discard pile becomes Joy.",
+  "FOOLDIY-SORROW_TO_JOY_POWER.smartDescription": "Until end of turn, Sadness entering your discard pile becomes Joy.",
+
+  "FOOLDIY-FORESEE_POWER.title": "Dead Fish Bliss",
+  "FOOLDIY-FORESEE_POWER.description": "At the start of your turn, look at the top X cards of your draw pile and discard any number of them (X = Sadness in your hand).",
+  "FOOLDIY-FORESEE_POWER.smartDescription": "At the start of your turn, look at the top X cards of your draw pile and discard any number of them (X = Sadness in your hand).",
+
+  "FOOLDIY-VIBRATING_STRING_POWER.title": "Vibrating String",
+  "FOOLDIY-VIBRATING_STRING_POWER.description": "Whenever your arrow count changes, draw a card.",
+  "FOOLDIY-VIBRATING_STRING_POWER.smartDescription": "Whenever your arrow count changes, draw a card.",
+
+  "FOOLDIY-TEMPORARY_ARROW_POWER.title": "Temporary Arrow",
+  "FOOLDIY-TEMPORARY_ARROW_POWER.description": "Gain an extra arrow this turn. It is removed at end of turn.",
+  "FOOLDIY-TEMPORARY_ARROW_POWER.smartDescription": "Gain an extra arrow this turn. It is removed at end of turn."
+}

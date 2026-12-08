@@ -1,0 +1,22 @@
+{
+
+  "FOOLDIY-RIVER_OF_SORROW_POWER.title": "逆流成河",
+  "FOOLDIY-RIVER_OF_SORROW_POWER.description": "回合开始时，如果你手牌中的悲伤比上回合开始时多，获得能量。",
+  "FOOLDIY-RIVER_OF_SORROW_POWER.smartDescription": "回合开始时，如果你手牌中的悲伤比上回合开始时多，获得能量。",
+
+  "FOOLDIY-SORROW_TO_JOY_POWER.title": "悲喜交加",
+  "FOOLDIY-SORROW_TO_JOY_POWER.description": "直到回合结束，进入弃牌堆的悲伤会变化为喜悦。",
+  "FOOLDIY-SORROW_TO_JOY_POWER.smartDescription": "直到回合结束，进入弃牌堆的悲伤会变化为喜悦。",
+
+  "FOOLDIY-FORESEE_POWER.title": "死鱼安乐",
+  "FOOLDIY-FORESEE_POWER.description": "回合开始时，查看抽牌堆顶 X 张牌，弃掉其中任意数量（X 为你手牌中悲伤的数量）。",
+  "FOOLDIY-FORESEE_POWER.smartDescription": "回合开始时，查看抽牌堆顶 X 张牌，弃掉其中任意数量（X 为你手牌中悲伤的数量）。",
+
+  "FOOLDIY-VIBRATING_STRING_POWER.title": "振弦",
+  "FOOLDIY-VIBRATING_STRING_POWER.description": "每当你的箭矢数量发生变化时，抽牌。",
+  "FOOLDIY-VIBRATING_STRING_POWER.smartDescription": "每当你的箭矢数量发生变化时，抽牌。",
+
+  "FOOLDIY-TEMPORARY_ARROW_POWER.title": "临时箭矢",
+  "FOOLDIY-TEMPORARY_ARROW_POWER.description": "本回合多一支箭矢，回合结束时收回。",
+  "FOOLDIY-TEMPORARY_ARROW_POWER.smartDescription": "本回合多一支箭矢，回合结束时收回。"
+}

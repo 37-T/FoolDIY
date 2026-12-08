@@ -1,0 +1,6 @@
+.godot/
+bin/
+obj/
+build/
+*.user
+publish/

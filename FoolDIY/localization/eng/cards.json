@@ -1,0 +1,46 @@
+{
+  "FOOLDIY-ROTTEN_JOKE.title": "Rotten Joke",
+  "FOOLDIY-ROTTEN_JOKE.description": "Deal {Damage:diff()} damage.\nAt the start of your turn, swap with a random [gold]Sadness[/gold] in your hand (wherever it is).",
+
+  "FOOLDIY-RIVER_OF_SORROW.title": "River of Sorrow",
+  "FOOLDIY-RIVER_OF_SORROW.description": "At the start of your turn, if you have more [gold]Sadness[/gold] in hand than at the start of last turn, gain {Energy:energyIcons()}.",
+
+  "FOOLDIY-TWEET_WAH.title": "Tweet Wah",
+  "FOOLDIY-TWEET_WAH.description": "Gain {StretchPower:diff()} [gold]Stretch[/gold].\nGain {AimPower:diff()} [gold]Aim[/gold].\nDraw {Cards:diff()} card(s) next turn.",
+
+  "FOOLDIY-HYMN.title": "Hymn",
+  "FOOLDIY-HYMN.description": "If you have all [gold]melodies[/gold], choose 1 of 3 random [gold]Tarot[/gold] cards and add it to your hand.",
+
+  "FOOLDIY-BORROW_ARROW.title": "Borrowed Arrow",
+  "FOOLDIY-BORROW_ARROW.description": "Gain {AimPower:diff()} [gold]Aim[/gold].\nGain an additional [gold]arrow[/gold] this turn.",
+
+  "FOOLDIY-WAH_PRELUDE.title": "Wah Prelude",
+  "FOOLDIY-WAH_PRELUDE.description": "Draw {Cards:diff()} card(s). Choose an Attack or Skill card; its name becomes Cho-Cho Ki-Ki for this combat.",
+
+  "FOOLDIY-BITTERNESS.title": "Bittersweet",
+  "FOOLDIY-BITTERNESS.description": "Draw {Cards:diff()} cards. Add {Cards:diff()} [gold]Sadness[/gold] into your hand.\nUntil end of turn, [gold]Sadness[/gold] entering your discard pile becomes [gold]Joy[/gold].",
+
+  "FOOLDIY-ADVERSITY.title": "Born in Adversity",
+  "FOOLDIY-ADVERSITY.description": "Gain {Block:diff()} [gold]Block[/gold]. Add 1 [gold]Sadness[/gold] into your hand.\nBefore you draw next turn, [gold]Foresee[/gold] X: look at the top X cards of your draw pile and discard any number of them (X is the [gold]Sadness[/gold] in your hand).",
+
+  "FOOLDIY-WAH_DRAW_BOW.title": "Wah Draw",
+  "FOOLDIY-WAH_DRAW_BOW.description": "Deal {Damage:diff()} damage 3 times. If the enemy is [gold]Impaled[/gold], add a [gold]Wild Shot[/gold] into your hand.",
+
+  "FOOLDIY-WILD_SHOT.title": "Wild Shot",
+  "FOOLDIY-WILD_SHOT.description": "Shoot an [gold]arrow[/gold] for {Damage:diff()} damage.",
+
+  "FOOLDIY-CHIRP_CALLER.title": "Chirp Caller",
+  "FOOLDIY-CHIRP_CALLER.description": "Gain {Block:diff()} [gold]Block[/gold].\nGain [gold]Aim[/gold] equal to the [gold]Stretch[/gold] this card consumed.",
+
+  "FOOLDIY-HEART_WALL.title": "Heart's Wall",
+  "FOOLDIY-HEART_WALL.description": "Transform 1 to {Cards:diff()} cards in your hand into [gold]Sadness[/gold]. For each [gold]Sadness[/gold] in your hand, gain {Block:diff()} [gold]Block[/gold].",
+
+  "FOOLDIY-MAGIC_ORB.title": "Magic Orb (Singleplayer)",
+  "FOOLDIY-MAGIC_ORB.description": "Deal {Damage:diff()} damage, then return to your draw pile and gain +{Increase:diff()} damage for this combat.\nWhen this card is [gold]Exhausted[/gold], deal 5 damage to ALL enemies.",
+
+  "FOOLDIY-FORTUNE_STRIKE.title": "Fortune Strike",
+  "FOOLDIY-FORTUNE_STRIKE.description": "Deal {Damage:diff()} damage X times. If this card kills an enemy, add a random [gold]Tarot[/gold] card into your hand.",
+
+  "FOOLDIY-VIBRATING_STRING.title": "Vibrating String",
+  "FOOLDIY-VIBRATING_STRING.description": "Whenever your [gold]arrow[/gold] count changes, draw {Cards:diff()} card(s)."
+}
