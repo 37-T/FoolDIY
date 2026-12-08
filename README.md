@@ -37,6 +37,16 @@ Steam 创意工坊：https://steamcommunity.com/sharedfiles/filedetails/?id=3853
 
 ---
 
+## 下载（不想自己编译）
+
+到 [Releases](https://github.com/37-T/FoolDIY/releases) 下载 `FoolDIY-v1.0.0.zip`，解压后把 `FoolDIY.dll`、`FoolDIY.pck`、`FoolDIY.json` 放进：
+
+```
+...\steamapps\common\Slay the Spire 2\mods\FoolDIY\
+```
+
+然后游戏内「设置 → Mod 设置」勾选，并确保已安装 BaseLib。
+
 ## 安装
 
 **方式一（推荐）**：Steam 创意工坊订阅 → 游戏内「设置 → Mod 设置」勾选。
