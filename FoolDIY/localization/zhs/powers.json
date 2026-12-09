@@ -9,8 +9,8 @@
   "FOOLDIY-SORROW_TO_JOY_POWER.smartDescription": "直到回合结束，进入弃牌堆的悲伤会变化为喜悦。",
 
   "FOOLDIY-FORESEE_POWER.title": "死鱼安乐",
-  "FOOLDIY-FORESEE_POWER.description": "回合开始时，查看抽牌堆顶 X 张牌，弃掉其中任意数量（X 为你手牌中悲伤的数量）。",
-  "FOOLDIY-FORESEE_POWER.smartDescription": "回合开始时，查看抽牌堆顶 X 张牌，弃掉其中任意数量（X 为你手牌中悲伤的数量）。",
+  "FOOLDIY-FORESEE_POWER.description": "回合开始时，查看抽牌堆顶X张牌，弃掉其中任意数量（X为你手牌中悲伤的数量）。",
+  "FOOLDIY-FORESEE_POWER.smartDescription": "回合开始时，查看抽牌堆顶X张牌，弃掉其中任意数量（X为你手牌中悲伤的数量）。",
 
   "FOOLDIY-VIBRATING_STRING_POWER.title": "振弦",
   "FOOLDIY-VIBRATING_STRING_POWER.description": "每当你的箭矢数量发生变化时，抽牌。",

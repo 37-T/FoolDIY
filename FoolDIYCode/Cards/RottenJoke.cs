@@ -80,8 +80,17 @@ public class RottenJoke() : FoolDIYCard(0, CardType.Attack, CardRarity.Uncommon,
         try
         {
             MainFile.Logger.Info($"[烂梗] {sourceType} -> 手牌，悲伤 -> {sourceType}");
-            await CardPileCmd.Add(this, PileType.Hand);
+
+            // 先把手牌里的悲伤换出去腾位置：手牌满时若先加自己，烂梗会直接进弃牌堆、交换就失败了
             await CardPileCmd.Add(sorrow, sourceType.Value, CardPilePosition.Random);
+            await CardPileCmd.Add(this, PileType.Hand);
+
+            if (Pile?.Type != PileType.Hand)
+            {
+                MainFile.Logger.Warn($"[烂梗] 换进手牌失败（当前在 {Pile?.Type.ToString() ?? "null"}），退回悲伤");
+                await CardPileCmd.Add(this, sourceType.Value, CardPilePosition.Random);
+                await CardPileCmd.Add(sorrow, PileType.Hand);
+            }
         }
         catch (Exception e)
         {

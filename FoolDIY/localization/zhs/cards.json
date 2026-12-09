@@ -1,46 +1,46 @@
 {
   "FOOLDIY-ROTTEN_JOKE.title": "烂梗",
-  "FOOLDIY-ROTTEN_JOKE.description": "造成 {Damage:diff()} 点伤害。\n你的回合开始时，和你手牌中的随机一张[gold]悲伤[/gold]交换（无论它在哪）。",
+  "FOOLDIY-ROTTEN_JOKE.description": "造成{Damage:diff()}点伤害。\n你的回合开始时，和你手牌中的随机一张[gold]悲伤[/gold]交换（无论它在哪）。",
 
   "FOOLDIY-RIVER_OF_SORROW.title": "逆流成河",
-  "FOOLDIY-RIVER_OF_SORROW.description": "回合开始时，如果你手牌中的[gold]悲伤[/gold]比上回合开始时多，获得 {Energy:energyIcons()}。",
+  "FOOLDIY-RIVER_OF_SORROW.description": "回合开始时，如果你手牌中的[gold]悲伤[/gold]比上回合开始时多，获得{Energy:energyIcons()}。",
 
   "FOOLDIY-TWEET_WAH.title": "叽 啾 哇",
-  "FOOLDIY-TWEET_WAH.description": "获得 {StretchPower:diff()} 点[gold]拉伸[/gold]。\n获得 {AimPower:diff()} 点[gold]瞄准[/gold]。\n下回合抽 {Cards:diff()} 张牌。",
+  "FOOLDIY-TWEET_WAH.description": "获得{StretchPower:diff()}点[gold]拉伸[/gold]。\n获得{AimPower:diff()}点[gold]瞄准[/gold]。\n下回合抽{Cards:diff()}张牌。",
 
   "FOOLDIY-HYMN.title": "传颂",
-  "FOOLDIY-HYMN.description": "如果你拥有所有[gold]旋律[/gold]，从 3 张随机的[gold]塔罗牌[/gold]中选择 1 张加入你的手牌。",
+  "FOOLDIY-HYMN.description": "如果你拥有所有[gold]旋律[/gold]，从3张随机的[gold]塔罗牌[/gold]中选择1张加入你的手牌。",
 
   "FOOLDIY-BORROW_ARROW.title": "借箭",
-  "FOOLDIY-BORROW_ARROW.description": "获得 {AimPower:diff()} 点[gold]瞄准[/gold]。\n在本回合获得一支额外[gold]箭矢[/gold]。",
+  "FOOLDIY-BORROW_ARROW.description": "获得{AimPower:diff()}点[gold]瞄准[/gold]。\n在本回合获得一支额外[gold]箭矢[/gold]。",
 
   "FOOLDIY-WAH_PRELUDE.title": "叽 前奏",
-  "FOOLDIY-WAH_PRELUDE.description": "抽 {Cards:diff()} 张牌。选择一张攻击牌或技能牌，在本场战斗中使其名称变为[gold]啾啾叽叽[/gold]。",
+  "FOOLDIY-WAH_PRELUDE.description": "抽{Cards:diff()}张牌。选择一张攻击牌或技能牌，在本场战斗中使其名称变为[gold]啾啾叽叽[/gold]。",
 
   "FOOLDIY-BITTERNESS.title": "悲喜交加",
-  "FOOLDIY-BITTERNESS.description": "抽 {Cards:diff()} 张牌，将 {Cards:diff()} 张[gold]悲伤[/gold]加入你的手牌。\n直到回合结束，进入弃牌堆的[gold]悲伤[/gold]会变化为[gold]喜悦[/gold]。",
+  "FOOLDIY-BITTERNESS.description": "抽{Cards:diff()}张牌，将{Cards:diff()}张[gold]悲伤[/gold]加入你的手牌。\n直到回合结束，进入弃牌堆的[gold]悲伤[/gold]会变化为[gold]喜悦[/gold]。",
 
   "FOOLDIY-ADVERSITY.title": "生于忧患",
-  "FOOLDIY-ADVERSITY.description": "获得 {Block:diff()} 点[gold]格挡[/gold]，将 1 张[gold]悲伤[/gold]加入你的手牌。\n下回合开始抽牌前，[gold]预见[/gold] X：查看抽牌堆顶 X 张牌，弃掉其中任意数量（X 为你手牌中[gold]悲伤[/gold]的数量）。",
+  "FOOLDIY-ADVERSITY.description": "获得{Block:diff()}点[gold]格挡[/gold]，将1张[gold]悲伤[/gold]加入你的手牌。\n下回合开始抽牌前，[gold]预见[/gold]X：查看抽牌堆顶X张牌，弃掉其中任意数量（X为你手牌中悲伤的数量）。",
 
   "FOOLDIY-WAH_DRAW_BOW.title": "哇 拉弓",
-  "FOOLDIY-WAH_DRAW_BOW.description": "造成 {Damage:diff()} 点伤害 3 次。如果敌人处于[gold]扎穿[/gold]状态，将一张[gold]胡乱射击[/gold]加入你的手牌。",
+  "FOOLDIY-WAH_DRAW_BOW.description": "造成{Damage:diff()}点伤害3次。如果敌人处于[gold]扎穿[/gold]状态，将一张[gold]胡乱射击[/gold]加入你的手牌。",
 
   "FOOLDIY-WILD_SHOT.title": "胡乱射击",
-  "FOOLDIY-WILD_SHOT.description": "发射一支[gold]箭矢[/gold]造成 {Damage:diff()} 点伤害。",
+  "FOOLDIY-WILD_SHOT.description": "发射一支[gold]箭矢[/gold]造成{Damage:diff()}点伤害。",
 
   "FOOLDIY-CHIRP_CALLER.title": "啾 叫器",
-  "FOOLDIY-CHIRP_CALLER.description": "获得 {Block:diff()} 点[gold]格挡[/gold]。\n获得相当于这张牌所消耗[gold]拉伸[/gold]的[gold]瞄准[/gold]。",
+  "FOOLDIY-CHIRP_CALLER.description": "获得{Block:diff()}点[gold]格挡[/gold]。\n获得相当于这张牌所消耗[gold]拉伸[/gold]的[gold]瞄准[/gold]。",
 
   "FOOLDIY-HEART_WALL.title": "心之壁",
-  "FOOLDIY-HEART_WALL.description": "将至少 1 张至多 {Cards:diff()} 张手牌变化为[gold]悲伤[/gold]，你的手牌中每有 1 张[gold]悲伤[/gold]，获得 {Block:diff()} 点[gold]格挡[/gold]。",
+  "FOOLDIY-HEART_WALL.description": "将至少1张至多{Cards:diff()}张手牌变化为[gold]悲伤[/gold]，你的手牌中每有1张[gold]悲伤[/gold]，获得{Block:diff()}点[gold]格挡[/gold]。",
 
   "FOOLDIY-MAGIC_ORB.title": "魔球（单机版）",
-  "FOOLDIY-MAGIC_ORB.description": "造成 {Damage:diff()} 点伤害，然后回到抽牌堆，并使其在本场战斗中的伤害 +{Increase:diff()}。\n这张牌被[gold]消耗[/gold]时，对所有敌人造成 5 点伤害。",
+  "FOOLDIY-MAGIC_ORB.description": "造成{Damage:diff()}点伤害，然后回到抽牌堆，并使其在本场战斗中的伤害+{Increase:diff()}。\n这张牌被[gold]消耗[/gold]时，对所有敌人造成5点伤害。",
 
   "FOOLDIY-FORTUNE_STRIKE.title": "占卜打击",
-  "FOOLDIY-FORTUNE_STRIKE.description": "造成 {Damage:diff()} 点伤害 X 次。如果这张牌杀死了一个敌人，将一张随机的[gold]塔罗牌[/gold]加入你的手牌。",
+  "FOOLDIY-FORTUNE_STRIKE.description": "造成{Damage:diff()}点伤害X次。如果这张牌杀死了一个敌人，将一张随机的[gold]塔罗牌[/gold]加入你的手牌。",
 
   "FOOLDIY-VIBRATING_STRING.title": "振弦",
-  "FOOLDIY-VIBRATING_STRING.description": "每当你的[gold]箭矢[/gold]数量发生变化时，抽 {Cards:diff()} 张牌。"
+  "FOOLDIY-VIBRATING_STRING.description": "每当你的[gold]箭矢[/gold]数量发生变化时，抽{Cards:diff()}张牌。"
 }
