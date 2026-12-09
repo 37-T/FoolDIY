@@ -3,7 +3,7 @@
   "name": "愚者 DIY 卡牌包",
   "author": "疯鸟千行（设计） / 移植制作：本地玩家",
   "description": "愚者 15 张 DIY 卡牌 + 5 个能力。卡牌设计来自百度贴吧 @疯鸟千行，原帖：https://tieba.baidu.com/p/11266747805",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "min_game_version": "0.114.0",
   "has_pck": true,
   "has_dll": true,
