@@ -28,9 +28,10 @@ public class Hymn() : FoolDIYCard(1, CardType.Skill, CardRarity.Uncommon, Target
     {
         var player = Owner;
 
-        var allMelodies = MelodyCmd.PlayedWahThisTurn(player)
-                          && MelodyCmd.PlayedChoThisTurn(player)
-                          && MelodyCmd.PlayedKiThisTurn(player);
+        // 0.115 起 MelodyCmd 的接口换成了 Has*Melody
+        var allMelodies = MelodyCmd.HasWahMelody(player)
+                          && MelodyCmd.HasChoMelody(player)
+                          && MelodyCmd.HasKiMelody(player);
         if (!allMelodies)
         {
             return;
